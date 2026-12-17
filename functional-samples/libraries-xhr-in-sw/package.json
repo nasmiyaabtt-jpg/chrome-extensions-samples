@@ -8,8 +8,8 @@
   },
   "license": "Apache 2.0",
   "devDependencies": {
-    "@rollup/plugin-commonjs": "29.0.3",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "rollup": "^4.63.4"
+    "@rollup/plugin-commonjs": "29.1.1",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "rollup": "^4.70.2"
   }
 }
